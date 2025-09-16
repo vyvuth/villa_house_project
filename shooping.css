@@ -16,3 +16,17 @@ ul li a:hover {
     top: 0;
     z-index: 99;
 }
+
+/* media screen  */
+@media screen and (max-width: 567px){
+    .footer_bio{
+        height: 50%;
+    }
+}
+
+@media screen and (max-width: 800px){
+    .footer_bio{
+        height: 100%;
+    }
+    
+}
